@@ -1,0 +1,19 @@
+# Prompts pour Titres et Miniatures
+
+## 1. 10 titres qui cliquent
+
+> Agis comme un expert YouTube.
+> Donne-moi 10 titres pour une vidéo sur [TON SUJET].
+> Les titres doivent donner envie de cliquer, créer de la curiosité, mais ne pas mentir.
+> Max 60 caractères par titre.
+
+## 2. Idée de miniature
+
+> Pour une vidéo avec le titre [TON TITRE], donne-moi 3 idées de miniatures.
+> Décris le texte à mettre, l'expression du visage, et les couleurs à utiliser.
+
+## 3. Description optimisée
+
+> Écris une description YouTube pour ma vidéo sur [TON SUJET].
+> 3 premiers lignes qui donnent envie de regarder, puis un résumé, puis 5 hashtags.
+> Ton simple et naturel.
